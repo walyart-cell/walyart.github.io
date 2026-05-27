@@ -1,1 +1,52 @@
-<h1>HELLO WORLD!</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Minimalist Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="store-container">
+    <h1>Indie Shop</h1>
+    
+    <!-- Product Image Placeholder -->
+    <img src="https://unsplash.com" alt="Product Image" class="product-image">
+    
+    <p class="price-tag">Price: $20 (Includes Shipping)</p>
+
+    <!-- STEP 1: PAYMENT SELECTION -->
+    <h3>Step 1: Choose Your Payment Method</h3>
+    <p>
+      <!-- REPLACE THE HREF LINK BELOW WITH YOUR PAYPAL.ME LINK -->
+      <a href="YOUR_PAYPAL_OR_VENMO_LINK_HERE" target="_blank" class="pay-btn">
+        Pay with PayPal / Venmo
+      </a>
+    </p>
+    <div class="crypto-section">
+      <label>Pay with Monero (XMR):</label>
+      <!-- REPLACE THE TEXT BELOW WITH YOUR ENTIRE ACTUAL MONERO WALLET STRING -->
+      <code>44AFF...[Your_Monero_Wallet_Address]</code>
+    </div>
+
+    <!-- STEP 2: ADDRESS AND PROOF COLLECTION -->
+    <h3>Step 2: Submit Your Shipping Address</h3>
+    <!-- REPLACE THE ACTION LINK BELOW WITH YOUR UNIQUE FORMSPREE ENDPOINT URL -->
+    <form action="https://formspree.io" method="POST">
+      
+      <label>Your Full Name</label>
+      <input type="text" name="name" placeholder="John Doe" required>
+
+      <label>Shipping Address</label>
+      <textarea name="address" rows="4" placeholder="123 Main St, Apt 4, New York, NY 10001" required></textarea>
+
+      <label>Payment Verification</label>
+      <input type="text" name="payment_proof" placeholder="Paste PayPal Transaction ID or Monero TxID" required>
+
+      <button type="submit" class="submit-btn">Submit Order & Ship My Item</button>
+    </form>
+  </div>
+
+</body>
+</html>
